@@ -12,6 +12,8 @@ EOF
 
 
 apt-get update --yes
+# The base image can be much older than the current packages.
+apt-get dist-upgrade --yes
 apt-get install --yes --no-install-recommends \
     alsa-utils \
     avahi-daemon \
